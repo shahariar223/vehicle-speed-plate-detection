@@ -60,4 +60,4 @@ Video footage: *add the original source and author here*.
 
 ## Contact
 
-Shahariar Sultan | shahariarsultan321@gmail.com | LinkedIn: [](https://www.linkedin.com/in/shahariarsultan/)
+Shahariar Sultan | shahariarsultan321@gmail.com | LinkedIn: https://www.linkedin.com/in/shahariarsultan/
